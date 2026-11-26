@@ -1,0 +1,25 @@
+text,label
+"Congratulations! You have won a free prize. Click now to claim your cash reward",spam
+"URGENT: Your account is selected for a cash bonus. Claim it today",spam
+"Earn money from home fast. Limited offer, click this link now",spam
+"Free entry in our weekly competition. Text WIN to receive your prize",spam
+"Act now to get a guaranteed loan with no checks",spam
+"Your package is waiting. Pay a small fee using this link",spam
+"Exclusive deal: buy now and get a free gift",spam
+"Make thousands instantly with this secret opportunity",spam
+"Your password will expire. Verify your account immediately at this link",spam
+"Lowest price medicine available online, order today",spam
+"Hey, are we still meeting for lunch tomorrow?",not_spam
+"Please find the notes from today's project meeting attached",not_spam
+"Your appointment is confirmed for Tuesday at 10 AM",not_spam
+"Can you review the report and send feedback by Friday?",not_spam
+"Thanks for helping me with the presentation yesterday",not_spam
+"The team standup has moved to 9:30 AM in the usual room",not_spam
+"Here is the invoice for the work completed last month",not_spam
+"Your order has shipped and should arrive in three business days",not_spam
+"Reminder: submit your assignment before the deadline",not_spam
+"Could you call me when you have a few minutes?",not_spam
+"Please join the video call using the meeting link at 2 PM",not_spam
+"Happy birthday! Hope you have a wonderful day",not_spam
+"Your bank statement for this month is now available",not_spam
+"Thanks, I received the document and will read it tonight",not_spam
